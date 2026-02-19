@@ -3,375 +3,309 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>М.Сумки | ИП Кубарев</title>
+    <title>М.Сумки · README</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
+        /* GitHub Readme стиль */
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-size: 16px;
             line-height: 1.6;
-            color: #1e293b;
-            background: #f8fafc;
-            padding: 2rem 1rem;
-        }
-
-        .container {
-            max-width: 1200px;
+            color: #24292e;
+            background-color: #ffffff;
+            max-width: 1012px;
             margin: 0 auto;
-            background: white;
-            border-radius: 24px;
-            box-shadow: 0 20px 40px -15px rgba(0,0,0,0.15);
-            overflow: hidden;
+            padding: 32px;
         }
 
-        .header {
-            background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
-            color: white;
-            padding: 2.5rem 2rem;
-            text-align: center;
+        h1, h2, h3, h4 {
+            margin-top: 24px;
+            margin-bottom: 16px;
+            font-weight: 600;
+            line-height: 1.25;
+            border-bottom: 1px solid #eaecef;
+            padding-bottom: 0.3em;
         }
 
-        .header h1 {
-            font-size: 2.5rem;
-            font-weight: 700;
-            margin-bottom: 0.5rem;
-            letter-spacing: -0.02em;
+        h1 { font-size: 2em; }
+        h2 { font-size: 1.5em; }
+        h3 { font-size: 1.25em; }
+
+        p, ul, ol {
+            margin-top: 0;
+            margin-bottom: 16px;
         }
 
-        .header .subtitle {
-            font-size: 1.1rem;
-            opacity: 0.95;
-            max-width: 600px;
-            margin: 0 auto;
+        code {
+            padding: 0.2em 0.4em;
+            margin: 0;
+            font-size: 85%;
+            background-color: rgba(27, 31, 35, 0.05);
+            border-radius: 3px;
+            font-family: "SF Mono", Monaco, Consolas, "Liberation Mono", Courier, monospace;
         }
 
-        .header .version {
-            display: inline-block;
-            background: rgba(255,255,255,0.2);
-            padding: 0.25rem 1rem;
-            border-radius: 100px;
-            font-size: 0.9rem;
-            margin-top: 1rem;
-            backdrop-filter: blur(10px);
+        pre {
+            padding: 16px;
+            overflow: auto;
+            font-size: 85%;
+            line-height: 1.45;
+            background-color: #f6f8fa;
+            border-radius: 3px;
+            margin-bottom: 16px;
         }
 
-        .nav {
-            background: #f1f5f9;
-            padding: 1rem 2rem;
+        pre code {
+            background-color: transparent;
+            padding: 0;
+        }
+
+        table {
+            display: block;
+            width: 100%;
+            overflow: auto;
+            border-collapse: collapse;
+            margin-bottom: 16px;
+        }
+
+        th {
+            font-weight: 600;
+            background-color: #f6f8fa;
+        }
+
+        th, td {
+            padding: 6px 13px;
+            border: 1px solid #dfe2e5;
+        }
+
+        blockquote {
+            padding: 0 1em;
+            color: #6a737d;
+            border-left: 0.25em solid #dfe2e5;
+            margin: 0 0 16px 0;
+        }
+
+        img {
+            max-width: 100%;
+            box-sizing: content-box;
+        }
+
+        hr {
+            height: 0.25em;
+            padding: 0;
+            margin: 24px 0;
+            background-color: #e1e4e8;
+            border: 0;
+        }
+
+        a {
+            color: #0366d6;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .feature-list {
             display: flex;
             flex-wrap: wrap;
-            gap: 0.75rem;
-            border-bottom: 1px solid #e2e8f0;
-            justify-content: center;
+            gap: 16px;
+            margin: 24px 0;
         }
 
-        .nav a {
-            background: white;
-            padding: 0.5rem 1.2rem;
-            border-radius: 100px;
-            font-size: 0.95rem;
-            font-weight: 500;
-            color: #6366f1;
-            text-decoration: none;
-            border: 1px solid #cbd5e1;
-            transition: all 0.2s;
-        }
-
-        .nav a:hover {
-            background: #6366f1;
-            color: white;
-            border-color: #6366f1;
-            transform: translateY(-2px);
-            box-shadow: 0 10px 20px -10px #6366f1;
-        }
-
-        .content {
-            padding: 2rem;
-        }
-
-        .section {
-            margin-bottom: 3rem;
-            scroll-margin-top: 1rem;
-        }
-
-        .section-title {
-            font-size: 1.8rem;
-            font-weight: 700;
-            color: #0f172a;
-            margin-bottom: 1.5rem;
-            padding-bottom: 0.5rem;
-            border-bottom: 3px solid #e2e8f0;
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-        }
-
-        .section-title span {
-            background: #6366f1;
-            color: white;
-            width: 40px;
-            height: 40px;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 12px;
-            font-size: 1.2rem;
-        }
-
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 1.5rem;
-            margin: 1.5rem 0;
-        }
-
-        .feature-card {
-            background: white;
-            border: 1px solid #e2e8f0;
-            border-radius: 20px;
-            padding: 1.5rem;
-            transition: all 0.3s;
-        }
-
-        .feature-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 20px 30px -15px rgba(99, 102, 241, 0.2);
-            border-color: #6366f1;
+        .feature-item {
+            flex: 1 1 250px;
+            padding: 16px;
+            background-color: #f6f8fa;
+            border-radius: 6px;
+            border: 1px solid #e1e4e8;
         }
 
         .feature-icon {
-            background: #f1f5f9;
-            width: 48px;
-            height: 48px;
-            border-radius: 16px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.5rem;
-            margin-bottom: 1rem;
-            color: #6366f1;
-        }
-
-        .tech-stack {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.75rem;
-            margin: 1.5rem 0;
-            justify-content: center;
+            font-size: 24px;
+            margin-bottom: 8px;
         }
 
         .tech-badge {
-            background: #f1f5f9;
-            color: #334155;
-            padding: 0.5rem 1.2rem;
-            border-radius: 100px;
-            font-size: 0.95rem;
-            font-weight: 500;
-            border: 1px solid #e2e8f0;
-        }
-
-        .tech-badge:hover {
-            background: #6366f1;
-            color: white;
-            border-color: #6366f1;
-        }
-
-        .table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 1.5rem 0;
-            background: white;
-            border-radius: 16px;
-            overflow: hidden;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-        }
-
-        .table th {
-            background: #f1f5f9;
-            padding: 1rem;
-            text-align: left;
-            font-weight: 600;
-            color: #334155;
-        }
-
-        .table td {
-            padding: 1rem;
-            border-top: 1px solid #e2e8f0;
+            display: inline-block;
+            padding: 4px 10px;
+            margin: 0 4px 4px 0;
+            background-color: #f1f8ff;
+            border: 1px solid #c8e1ff;
+            border-radius: 3px;
+            font-size: 14px;
+            color: #0366d6;
         }
 
         .step-list {
-            list-style: none;
-            padding: 0;
+            padding-left: 24px;
+            list-style-type: none;
         }
 
         .step-list li {
-            padding: 0.75rem 0;
-            padding-left: 2rem;
+            margin-bottom: 8px;
             position: relative;
-            border-bottom: 1px dashed #e2e8f0;
-        }
-
-        .step-list li:last-child {
-            border-bottom: none;
         }
 
         .step-list li::before {
-            content: "✅";
+            content: "✓";
+            color: #28a745;
+            font-weight: bold;
             position: absolute;
-            left: 0;
-            color: #6366f1;
-            font-size: 1rem;
-        }
-
-        .guide-section {
-            background: #f8fafc;
-            border-radius: 20px;
-            padding: 1.5rem;
-            margin: 1.5rem 0;
-            border: 1px solid #e2e8f0;
-        }
-
-        .guide-section h3 {
-            color: #6366f1;
-            margin-bottom: 1rem;
-            font-size: 1.3rem;
-        }
-
-        .note {
-            background: #fff7ed;
-            border-left: 4px solid #f97316;
-            padding: 1rem 1.5rem;
-            border-radius: 12px;
-            margin: 1.5rem 0;
-        }
-
-        .footer {
-            background: #1e293b;
-            color: white;
-            padding: 2rem;
-            text-align: center;
-            margin-top: 2rem;
+            left: -20px;
         }
 
         .badge {
             display: inline-block;
-            background: #e0f2fe;
-            color: #0369a1;
-            padding: 0.2rem 0.8rem;
-            border-radius: 100px;
-            font-size: 0.8rem;
+            padding: 3px 7px;
+            font-size: 12px;
             font-weight: 600;
-            margin-left: 0.5rem;
+            line-height: 1;
+            border-radius: 3px;
+            background-color: #e7f3ff;
+            color: #0366d6;
+            margin-left: 6px;
         }
 
-        @media (max-width: 768px) {
-            .header h1 {
-                font-size: 2rem;
-            }
-            .nav a {
-                width: 100%;
-                text-align: center;
-            }
+        .note {
+            padding: 16px;
+            margin-bottom: 16px;
+            background-color: #fff5b1;
+            border-left: 4px solid #f9c513;
+            border-radius: 3px;
+        }
+
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eaecef;
+            text-align: center;
+            color: #586069;
+            font-size: 14px;
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <div class="header">
-            <h1>👜 М.Сумки</h1>
-            <div class="subtitle">Информационная система для учёта и анализа качества услуг</div>
-            <div class="subtitle" style="font-size: 1rem; margin-top: 0.5rem;">ИП Кубарев · Розничная продажа сумок и аксессуаров</div>
-            <div class="version">Версия 2.0.0 · Мобильное приложение</div>
+
+    <!-- Заголовок -->
+    <h1 align="center">👜 М.Сумки</h1>
+    
+    <p align="center">
+        <b>Информационная система для учёта и анализа качества услуг</b><br>
+        <i>ИП Кубарев · Розничная продажа сумок и аксессуаров</i>
+    </p>
+
+    <p align="center">
+        <a href="#-основные-возможности">Возможности</a> •
+        <a href="#-технологии">Технологии</a> •
+        <a href="#-структура-проекта">Структура</a> •
+        <a href="#-сборка-и-запуск">Сборка</a> •
+        <a href="#-руководство-пользователя">Руководство</a> •
+        <a href="#-база-данных">База данных</a>
+    </p>
+
+    <hr>
+
+    <!-- О проекте -->
+    <h2>📌 О проекте</h2>
+    
+    <p>
+        <strong>М.Сумки</strong> — мобильное приложение для автоматизации процессов контроля качества услуг 
+        в компании <strong>«ИП Кубарев»</strong> (розничная продажа сумок и аксессуаров). Проект разработан 
+        на основе курсовой работы Тропкина И.Б. (группа 4-09ПС-3, Тверской промышленно-экономический колледж, 2025).
+    </p>
+
+    <p>
+        <em>Оригинальный проект был реализован на C#/WPF с СУБД Microsoft SQL Server. Данная мобильная версия 
+        адаптирует ключевые функции для платформы Android, сохраняя ролевую модель, структуру данных и основные 
+        бизнес-процессы.</em>
+    </p>
+
+    <hr>
+
+    <!-- Основные возможности -->
+    <h2>✨ Основные возможности</h2>
+
+    <div class="feature-list">
+        <div class="feature-item">
+            <div class="feature-icon">👤</div>
+            <h3 style="margin: 0 0 8px 0;">Личный профиль</h3>
+            <p style="margin: 0;">Регистрация и управление персональными данными пользователя</p>
         </div>
-
-        <div class="nav">
-            <a href="#features">✨ Возможности</a>
-            <a href="#tech">🛠 Технологии</a>
-            <a href="#structure">📁 Структура</a>
-            <a href="#setup">🚀 Сборка</a>
-            <a href="#guide">📘 Руководство</a>
-            <a href="#database">🗄 База данных</a>
+        <div class="feature-item">
+            <div class="feature-icon">📦</div>
+            <h3 style="margin: 0 0 8px 0;">Каталог товаров</h3>
+            <p style="margin: 0;">Просмотр категорий и товаров (сумки, аксессуары)</p>
         </div>
+        <div class="feature-item">
+            <div class="feature-icon">⭐</div>
+            <h3 style="margin: 0 0 8px 0;">Отзывы</h3>
+            <p style="margin: 0;">Просмотр отзывов о товарах по категориям</p>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">💳</div>
+            <h3 style="margin: 0 0 8px 0;">Карта покупателя</h3>
+            <p style="margin: 0;">Персональная карта со штрих-кодом для бонусов и скидок</p>
+        </div>
+    </div>
 
-        <div class="content">
-            <section id="features" class="section">
-                <h2 class="section-title"><span>✨</span> Основные возможности</h2>
-                <div class="features-grid">
-                    <div class="feature-card">
-                        <div class="feature-icon">👤</div>
-                        <h3>Личный профиль</h3>
-                        <p>Регистрация и управление персональными данными пользователя</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">📦</div>
-                        <h3>Каталог товаров</h3>
-                        <p>Просмотр категорий и товаров (сумки, аксессуары)</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">⭐</div>
-                        <h3>Отзывы</h3>
-                        <p>Просмотр отзывов о товарах по категориям</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">💳</div>
-                        <h3>Карта покупателя</h3>
-                        <p>Персональная карта со штрих-кодом для бонусов и скидок</p>
-                    </div>
-                </div>
-            </section>
+    <hr>
 
-            <section id="tech" class="section">
-                <h2 class="section-title"><span>🛠</span> Технологии</h2>
-                <div class="tech-stack">
-                    <span class="tech-badge">Kotlin 1.9.20</span>
-                    <span class="tech-badge">Android 15+</span>
-                    <span class="tech-badge">Room 2.6.1</span>
-                    <span class="tech-badge">Coroutines 1.7.3</span>
-                    <span class="tech-badge">MVVM</span>
-                    <span class="tech-badge">LiveData</span>
-                    <span class="tech-badge">ViewPager2</span>
-                    <span class="tech-badge">Material Design 3</span>
-                </div>
+    <!-- Технологии -->
+    <h2>🛠 Технологии</h2>
 
-                <table class="table">
-                    <tr>
-                        <th>Компонент</th>
-                        <th>Назначение</th>
-                    </tr>
-                    <tr>
-                        <td><strong>Kotlin</strong></td>
-                        <td>Основной язык разработки для Android</td>
-                    </tr>
-                    <tr>
-                        <td><strong>MVVM + ViewModel</strong></td>
-                        <td>Архитектура, разделение логики и UI</td>
-                    </tr>
-                    <tr>
-                        <td><strong>LiveData</strong></td>
-                        <td>Реактивное обновление данных</td>
-                    </tr>
-                    <tr>
-                        <td><strong>ViewPager2 + TabLayout</strong></td>
-                        <td>Многостраничный интерфейс</td>
-                    </tr>
-                    <tr>
-                        <td><strong>RecyclerView</strong></td>
-                        <td>Отображение списков категорий и товаров</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Room + Coroutines</strong></td>
-                        <td>Локальная база данных и асинхронность</td>
-                    </tr>
-                </table>
-            </section>
+    <p>
+        <span class="tech-badge">Kotlin 1.9.20</span>
+        <span class="tech-badge">Android 15+</span>
+        <span class="tech-badge">Room 2.6.1</span>
+        <span class="tech-badge">Coroutines 1.7.3</span>
+        <span class="tech-badge">MVVM</span>
+        <span class="tech-badge">LiveData</span>
+        <span class="tech-badge">ViewPager2</span>
+        <span class="tech-badge">Material Design 3</span>
+    </p>
 
-            <section id="structure" class="section">
-                <h2 class="section-title"><span>📁</span> Структура проекта</h2>
-                <pre style="background: #1e293b; color: #e2e8f0; padding: 1.5rem; border-radius: 16px; overflow-x: auto;">
+    <table>
+        <thead>
+            <tr>
+                <th>Компонент</th>
+                <th>Назначение</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Kotlin</strong></td>
+                <td>Основной язык разработки для Android</td>
+            </tr>
+            <tr>
+                <td><strong>MVVM + ViewModel</strong></td>
+                <td>Архитектура, разделение логики и UI</td>
+            </tr>
+            <tr>
+                <td><strong>LiveData</strong></td>
+                <td>Реактивное обновление данных</td>
+            </tr>
+            <tr>
+                <td><strong>ViewPager2 + TabLayout</strong></td>
+                <td>Многостраничный интерфейс</td>
+            </tr>
+            <tr>
+                <td><strong>RecyclerView</strong></td>
+                <td>Отображение списков категорий и товаров</td>
+            </tr>
+            <tr>
+                <td><strong>Room + Coroutines</strong></td>
+                <td>Локальная база данных и асинхронность</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr>
+
+    <!-- Структура проекта -->
+    <h2>📁 Структура проекта</h2>
+
+    <pre>
 📦 M.Sumki
 ├── 📂 app
 │   ├── 📂 src/main/java/com/msumki
@@ -387,141 +321,160 @@
 │   │   │   └── 📂 reviews      # Отзывы
 │   │   ├── 📂 viewmodel        # ViewModel компоненты
 │   │   └── 📂 utils            # Утилиты
-│   └── 📂 res                  # Ресурсы
+│   └── 📂 res                  # Ресурсы (макеты, изображения)
 └── README.md</pre>
-            </section>
 
-            <section id="setup" class="section">
-                <h2 class="section-title"><span>🚀</span> Сборка и запуск</h2>
-                <ol class="step-list">
-                    <li>Клонируйте репозиторий или откройте проект в <strong>Android Studio</strong></li>
-                    <li>Убедитесь, что используется <strong>Android Gradle Plugin 8.2.0</strong> и <strong>Gradle 8.4</strong></li>
-                    <li>Выполните синхронизацию: <code>File → Sync Project with Gradle Files</code></li>
-                    <li>Запустите приложение на эмуляторе или реальном устройстве (Android 6.0+)</li>
-                </ol>
-                <div class="note">
-                    💡 <strong>Совет:</strong> База данных создаётся автоматически при первом запуске. Для перехода на удалённый SQL Server потребуется адаптация DAO-слоя.
-                </div>
-            </section>
+    <hr>
 
-            <section id="guide" class="section">
-                <h2 class="section-title"><span>📘</span> Руководство пользователя</h2>
-                
-                <div class="guide-section">
-                    <h3>📝 Регистрация</h3>
-                    <ol class="step-list">
-                        <li>На экране входа нажмите <strong>«Зарегистрироваться»</strong></li>
-                        <li>Заполните поля: Email, Пароль (≥6 символов), Подтверждение, ФИО, Телефон (11 цифр), Дата рождения</li>
-                        <li>Нажмите <strong>«Зарегистрироваться»</strong></li>
-                        <li>После успешной регистрации — автоматический переход на экран входа</li>
-                    </ol>
-                </div>
+    <!-- Сборка и запуск -->
+    <h2>🚀 Сборка и запуск</h2>
 
-                <div class="guide-section">
-                    <h3>🔐 Вход в систему</h3>
-                    <ol class="step-list">
-                        <li>Введите Email и пароль</li>
-                        <li>Нажмите <strong>«Войти»</strong></li>
-                        <li>При успешном входе открывается главный экран (Каталог)</li>
-                    </ol>
-                    <div class="note">
-                        ⚠️ При ошибке поля подсвечиваются красным. Проверьте правильность ввода.
-                    </div>
-                </div>
+    <ol class="step-list">
+        <li><strong>Клонируйте репозиторий</strong> или откройте проект в <strong>Android Studio</strong></li>
+        <li>Убедитесь, что используется <strong>Android Gradle Plugin 8.2.0</strong> и <strong>Gradle 8.4</strong></li>
+        <li>Выполните синхронизацию: <code>File → Sync Project with Gradle Files</code></li>
+        <li>Запустите приложение на эмуляторе или реальном устройстве (Android 6.0+)</li>
+    </ol>
 
-                <div class="guide-section">
-                    <h3>🏠 Главный экран (Каталог)</h3>
-                    <ul class="step-list">
-                        <li><strong>Кнопка «Личный кабинет»</strong> — переход в профиль</li>
-                        <li><strong>Категории товаров</strong> — нажмите для просмотра отзывов</li>
-                    </ul>
-                </div>
+    <blockquote>
+        💡 <strong>Совет:</strong> База данных создаётся автоматически при первом запуске. Для перехода на удалённый SQL Server потребуется адаптация DAO-слоя.
+    </blockquote>
 
-                <div class="guide-section">
-                    <h3>👤 Личный кабинет</h3>
-                    <ul class="step-list">
-                        <li><strong>Приветствие:</strong> «Добро пожаловать, [Имя]!»</li>
-                        <li><strong>Отображается:</strong> ФИО, дата рождения, телефон, email</li>
-                        <li><strong>Кнопка «Карта покупателя»</strong> — переход к карте</li>
-                        <li><strong>Кнопка «Назад в каталог»</strong> — возврат</li>
-                    </ul>
-                </div>
+    <hr>
 
-                <div class="guide-section">
-                    <h3>💳 Карта покупателя</h3>
-                    <ul class="step-list">
-                        <li>Открывается кнопкой <strong>«Перейти к карте»</strong> в профиле</li>
-                        <li>Содержит: имя владельца, штрих-код, информацию о карте</li>
-                        <li><strong>Использование:</strong> покажите штрих-код кассиру или назовите номер карты</li>
-                        <li><strong>Возврат:</strong> кнопка «Вернуться в личный кабинет»</li>
-                    </ul>
-                </div>
+    <!-- Руководство пользователя -->
+    <h2>📘 Руководство пользователя</h2>
 
-                <div class="guide-section">
-                    <h3>⭐ Отзывы</h3>
-                    <ol class="step-list">
-                        <li>На главном экране выберите категорию товаров</li>
-                        <li>Откроется экран с отзывами</li>
-                        <li>Возврат: кнопка <strong>«Вернуться в каталог»</strong></li>
-                    </ol>
-                </div>
-            </section>
+    <h3>📝 Регистрация</h3>
+    <ol class="step-list">
+        <li>На экране входа нажмите <strong>«Зарегистрироваться»</strong></li>
+        <li>Заполните поля:
+            <ul>
+                <li><strong>Email</strong> — электронная почта</li>
+                <li><strong>Пароль</strong> — не менее 6 символов</li>
+                <li><strong>Подтверждение пароля</strong> — повторите пароль</li>
+                <li><strong>ФИО</strong> — фамилия, имя, отчество</li>
+                <li><strong>Телефон</strong> — 11 цифр (например, 89991234567)</li>
+                <li><strong>Дата рождения</strong> — в формате ДД.ММ.ГГГГ</li>
+            </ul>
+        </li>
+        <li>Нажмите <strong>«Зарегистрироваться»</strong></li>
+        <li>После успешной регистрации — автоматический переход на экран входа</li>
+    </ol>
 
-            <section id="database" class="section">
-                <h2 class="section-title"><span>🗄</span> База данных</h2>
-                <p>Приложение использует <strong>Room</strong> для локального хранения. Схема совместима с SQL Server.</p>
-                
-                <table class="table">
-                    <tr>
-                        <th>Таблица</th>
-                        <th>Описание</th>
-                    </tr>
-                    <tr>
-                        <td><code>users</code></td>
-                        <td>Пользователи (email, пароль, ФИО, телефон, дата рождения)</td>
-                    </tr>
-                    <tr>
-                        <td><code>categories</code></td>
-                        <td>Категории товаров</td>
-                    </tr>
-                    <tr>
-                        <td><code>products</code></td>
-                        <td>Товары (сумки, аксессуары)</td>
-                    </tr>
-                    <tr>
-                        <td><code>reviews</code></td>
-                        <td>Отзывы пользователей</td>
-                    </tr>
-                    <tr>
-                        <td><code>loyalty_cards</code></td>
-                        <td>Карты покупателя (номер, штрих-код, бонусы)</td>
-                    </tr>
-                </table>
+    <h3>🔐 Вход в систему</h3>
+    <ol class="step-list">
+        <li>Введите <strong>Email</strong> и <strong>пароль</strong></li>
+        <li>Нажмите <strong>«Войти»</strong></li>
+        <li>При успешном входе открывается главный экран (Каталог)</li>
+    </ol>
 
-                <div class="note">
-                    ⚠️ <strong>Важно:</strong> Структура спроектирована с учётом возможной миграции на удалённый SQL Server.
-                </div>
-            </section>
+    <blockquote>
+        ⚠️ <strong>При ошибке</strong> поля подсвечиваются красным. Проверьте правильность ввода данных.
+    </blockquote>
 
-            <section class="section">
-                <h2 class="section-title"><span>📄</span> О проекте</h2>
-                <p style="background: #f1f5f9; padding: 1.5rem; border-radius: 16px;">
-                    <strong>М.Сумки</strong> — мобильная версия информационной системы, разработанной в рамках курсового проекта 
-                    <strong>Тропкина Ильи Борисовича</strong> (группа 4-09ПС-3, Тверской промышленно-экономический колледж, 2025).<br><br>
-                    Оригинальный проект <strong>«ИП Кубарев»</strong> был реализован на C#/WPF с СУБД Microsoft SQL Server и предназначался 
-                    для автоматизации учёта качества услуг в розничной торговле сумками и аксессуарами. Данное мобильное приложение 
-                    адаптирует ключевые функции для платформы Android, сохраняя ролевую модель, структуру данных и основные бизнес-процессы.
-                </p>
-            </section>
-        </div>
+    <h3>🏠 Главный экран (Каталог)</h3>
+    <ul class="step-list">
+        <li><strong>Кнопка «Личный кабинет»</strong> — переход в профиль</li>
+        <li><strong>Категории товаров</strong> — нажмите для просмотра отзывов</li>
+    </ul>
 
-        <div class="footer">
-            <p>© 2026 М.Сумки | ИП Кубарев</p>
-            <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;">
-                Версия 2.0.0 · Мобильное приложение<br>
-                Основано на курсовом проекте Тропкина И.Б. (группа 4-09ПС-3)
-            </p>
-        </div>
+    <h3>👤 Личный кабинет</h3>
+    <ul class="step-list">
+        <li><strong>Приветствие:</strong> «Добро пожаловать, [Имя]!»</li>
+        <li><strong>Отображается:</strong> ФИО, дата рождения, телефон, email</li>
+        <li><strong>Кнопка «Карта покупателя»</strong> — переход к карте</li>
+        <li><strong>Кнопка «Назад в каталог»</strong> — возврат</li>
+    </ul>
+
+    <h3>💳 Карта покупателя</h3>
+    <ul class="step-list">
+        <li>Открывается кнопкой <strong>«Перейти к карте»</strong> в профиле</li>
+        <li>Содержит: имя владельца, штрих-код, информацию о карте</li>
+        <li><strong>Использование:</strong> покажите штрих-код кассиру или назовите номер карты</li>
+        <li><strong>Возврат:</strong> кнопка «Вернуться в личный кабинет»</li>
+    </ul>
+
+    <h3>⭐ Отзывы</h3>
+    <ol class="step-list">
+        <li>На главном экране выберите категорию товаров</li>
+        <li>Откроется экран с отзывами</li>
+        <li>Возврат: кнопка <strong>«Вернуться в каталог»</strong></li>
+    </ol>
+
+    <hr>
+
+    <!-- База данных -->
+    <h2>🗄 База данных</h2>
+
+    <p>Приложение использует <strong>Room</strong> для локального хранения. Схема совместима с SQL Server.</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Таблица</th>
+                <th>Описание</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><code>users</code></td>
+                <td>Пользователи (email, пароль, ФИО, телефон, дата рождения)</td>
+            </tr>
+            <tr>
+                <td><code>categories</code></td>
+                <td>Категории товаров</td>
+            </tr>
+            <tr>
+                <td><code>products</code></td>
+                <td>Товары (сумки, аксессуары)</td>
+            </tr>
+            <tr>
+                <td><code>reviews</code></td>
+                <td>Отзывы пользователей</td>
+            </tr>
+            <tr>
+                <td><code>loyalty_cards</code></td>
+                <td>Карты покупателя (номер, штрих-код, бонусы)</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <blockquote>
+        ⚠️ <strong>Важно:</strong> Структура спроектирована с учётом возможной миграции на удалённый SQL Server.
+    </blockquote>
+
+    <hr>
+
+    <!-- Автор и благодарности -->
+    <h2>📄 Об авторе</h2>
+
+    <p>
+        <strong>Автор проекта:</strong> Тропкин Илья Борисович, группа 4-09ПС-3<br>
+        <strong>Руководитель:</strong> Малый Алексей Викторович<br>
+        <strong>Учебное заведение:</strong> ГБПОУ «Тверской промышленно-экономический колледж»<br>
+        <strong>Год разработки:</strong> 2025-2026
+    </p>
+
+    <p>
+        Оригинальный курсовой проект <strong>«Разработка информационной системы "ИП Кубарев"»</strong> был выполнен 
+        на платформе .NET (C#/WPF) с использованием СУБД Microsoft SQL Server. Мобильная версия адаптирует ключевые 
+        функции для Android, сохраняя основные бизнес-процессы и структуру данных.
+    </p>
+
+    <hr>
+
+    <!-- Лицензия -->
+    <h2>📄 Лицензия</h2>
+
+    <p>Проект предназначен для образовательных целей и демонстрации навыков разработки.</p>
+
+    <!-- Футер -->
+    <div class="footer">
+        <p>© 2026 М.Сумки | ИП Кубарев</p>
+        <p>Версия 2.0.0 · Мобильное приложение для Android</p>
+        <p><a href="#">Вернуться к началу</a></p>
     </div>
+
 </body>
 </html>
