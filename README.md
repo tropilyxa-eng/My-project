@@ -18,35 +18,33 @@
 
 ## ✨ Основные возможности
 
-✅ **Управление заказами** – фиксация, поиск и отслеживание статуса заказов  
-✅ **Учёт товаров** – контроль остатков сумок и аксессуаров на складе  
-✅ **Клиентская база (CRM)** – хранение данных покупателей и истории покупок  
+✅ **Товары** – поиск товаров   
+✅ **Клиентская база (CRM)** – хранение данных покупателей  
 ✅ **Обратная связь** – сбор и анализ отзывов и жалоб клиентов  
-✅ **Аналитика качества** – формирование отчетов по инцидентам и уровню обслуживания  
 ✅ **Карта покупателя** – генерация персонального штрих-кода для программы лояльности  
-✅ **Ролевая модель** – руководитель / сотрудник / администратор  
+✅ **Ролевая модель** – пользователь
 
 ---
 
 ## 🛠 Технологии
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C%23-12.0-purple?style=for-the-badge&logo=csharp" alt="C#"/>
-  <img src="https://img.shields.io/badge/WPF-6.0-green?style=for-the-badge&logo=dotnet" alt="WPF"/>
-  <img src="https://img.shields.io/badge/.NET-8.0-blue?style=for-the-badge&logo=dotnet" alt=".NET"/>
-  <img src="https://img.shields.io/badge/SQL%20Server-2022-red?style=for-the-badge&logo=microsoftsqlserver" alt="SQL Server"/>
-  <img src="https://img.shields.io/badge/Visual%20Studio-2022-5C2D91?style=for-the-badge&logo=visualstudio" alt="Visual Studio"/>
+  <img src="https://img.shields.io/badge/Kotlin-1.9.20-purple?style=for-the-badge&logo=kotlin" alt="Kotlin"/>
+  <img src="https://img.shields.io/badge/Android-36-green?style=for-the-badge&logo=android" alt="Android"/>
+  <img src="https://img.shields.io/badge/Room-2.6.1-blue?style=for-the-badge&logo=sqlite" alt="Room"/>
+  <img src="https://img.shields.io/badge/Coroutines-1.7.3-orange?style=for-the-badge&logo=kotlin" alt="Coroutines"/>
+  <img src="https://img.shields.io/badge/Material%20Design-3.0-ff69b4?style=for-the-badge&logo=materialdesign" alt="Material"/>
 </p>
 
-| Компонент                     | Назначение                               |
-|-------------------------------|------------------------------------------|
-| C# / WPF (Windows Presentation Foundation) | Разработка современного графического интерфейса |
-| .NET 8.0                      | Платформа для выполнения приложения      |
-| Microsoft SQL Server 2022     | Надёжное хранение и управление данными   |
-| Visual Studio 2022             | Интегрированная среда разработки         |
-| Entity Framework Core         | Взаимодействие с базой данных (ORM)      |
+| Компонент          | Назначение                               |
+|--------------------|------------------------------------------|
+| Kotlin             | Основной язык разработки                 |
+| MVVM + ViewModel   | Архитектура, разделение логики и UI      |
+| LiveData           | Реактивное обновление данных              |
+| ViewPager2 + TabLayout | Многостраничный интерфейс создания встреч |
+| RecyclerView       | Отображение списков участников и повестки |
+| Room + Coroutines  | Локальная база данных и асинхронность     |
 
----
 
 ## 🚀 Сборка и запуск
 
