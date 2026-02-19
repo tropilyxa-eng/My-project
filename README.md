@@ -27,7 +27,7 @@
 ## 🛠 Технологии
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Kotlin-1.9.20-purple?style=for-the-badge&logo=kotlin" alt="Kotlin"/>
+  <img src="https://img.shields.io/badge/Kotlin-1.9.20-purple?style=for-the-badge&logo=kotlin" alt="Java"/>
   <img src="https://img.shields.io/badge/Android-36-green?style=for-the-badge&logo=android" alt="Android"/>
   <img src="https://img.shields.io/badge/Room-2.6.1-blue?style=for-the-badge&logo=sqlite" alt="Room"/>
   <img src="https://img.shields.io/badge/Coroutines-1.7.3-orange?style=for-the-badge&logo=kotlin" alt="Coroutines"/>
@@ -36,7 +36,7 @@
 
 | Компонент          | Назначение                               |
 |--------------------|------------------------------------------|
-| Kotlin             | Основной язык разработки                 |
+| Java             | Основной язык разработки                 |
 | MVVM + ViewModel   | Архитектура, разделение логики и UI      |
 | LiveData           | Реактивное обновление данных              |
 | ViewPager2 + TabLayout | Многостраничный интерфейс создания встреч |
