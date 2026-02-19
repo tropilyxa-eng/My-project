@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Личный кабинет"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:background="#2196F3"
+        android:textColor="#FFFFFF"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="15dp">
+
+            <TextView
+                android:id="@+id/notificationsTextView"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Добро пожаловать!"
+                android:gravity="center_vertical"
+                android:padding="10dp"
+                android:background="#E3F2FD"
+                android:layout_marginBottom="15dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Личная информация"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:id="@+id/fullNameTextView"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:text="ФИО:"
+                android:gravity="center_vertical"
+                android:padding="10dp"
+                android:background="#F5F5F5"
+                android:layout_marginBottom="5dp"/>
+
+            <TextView
+                android:id="@+id/birthDateTextView"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:text="Дата рождения:"
+                android:gravity="center_vertical"
+                android:padding="10dp"
+                android:background="#F5F5F5"
+                android:layout_marginBottom="5dp"/>
+
+            <TextView
+                android:id="@+id/phoneTextView"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:text="Телефон:"
+                android:gravity="center_vertical"
+                android:padding="10dp"
+                android:background="#F5F5F5"
+                android:layout_marginBottom="5dp"/>
+
+            <TextView
+                android:id="@+id/emailTextView"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:text="Email:"
+                android:gravity="center_vertical"
+                android:padding="10dp"
+                android:background="#F5F5F5"
+                android:layout_marginBottom="15dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Реферальная система"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp"/>
+
+            <Button
+                android:id="@+id/referralButton"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:text="Перейти к карте"
+                android:layout_marginBottom="10dp"/>
+
+            <Button
+                android:id="@+id/backToCatalogButton"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:text="Вернуться в каталог"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
